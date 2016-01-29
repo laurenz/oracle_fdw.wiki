@@ -1,0 +1,1 @@
+- [[Setting up Oracle Instant Client 12 on Debian Jessie|setting-up-oracle-instant-client-12-on-debian-jessie]]
