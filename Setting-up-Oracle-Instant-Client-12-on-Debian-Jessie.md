@@ -1,4 +1,3 @@
-# Setting up Oracle Instant Client 12 on Debian Jessie
 ## debs
 Convert rpm files by alien as usual.
 ## Configuring tnsnames.ora
