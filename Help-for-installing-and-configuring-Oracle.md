@@ -1,1 +1,2 @@
 - [[Setting up Oracle Instant Client 12 on Debian Jessie|Setting-up-Oracle-Instant-Client-12-on-Debian-Jessie]]
+- [[Installing Oracle Instant Client on Ubuntu|Installing-Oracle-Instant-Client-on-Ubuntu]]
