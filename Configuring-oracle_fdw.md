@@ -1,0 +1,1 @@
+- [[Configuring BigSQL Windows installation for oracle_fdw|Configuring-BigSQL-Windows-installation-for-oracle_fdw]]
