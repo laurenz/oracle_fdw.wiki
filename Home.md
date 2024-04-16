@@ -6,3 +6,4 @@ Current categories are:
 - [[Help for installing and configuring Oracle|Help-for-installing-and-configuring-Oracle]]
 - [[Oracle errors|Oracle-errors]]
 - [[Configuring oracle_fdw|Configuring-oracle_fdw]]
+- [[Comments import from Oracle to foreign tables|Comments-import]]
